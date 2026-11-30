@@ -7,3 +7,29 @@ theme = 'PaperMod'
   defaultTheme = 'auto'
   ShowReadingTime = true
   ShowCodeCopyButtons = true
+
+  [params.homeInfoParams]
+    Title = "Hi, I'm Alp Eren"
+    Content = "Exploring offensive security, web exploitation, and programming (mostly Python). Here I document CTF write-ups and vulnerability analyses."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/kotiaeion2512"
+
+[[menu.main]]
+  identifier = "posts"
+  name = "Posts"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "tchef"
+  name = "TChef"
+  url = "https://github.com/kotiaeion2512/TChef"
+  weight = 30
