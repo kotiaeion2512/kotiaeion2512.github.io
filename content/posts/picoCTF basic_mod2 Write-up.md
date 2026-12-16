@@ -1,9 +1,15 @@
 ---
+title: "picoCTF - basic_mod2 Write-up"
+date: 2026-12-16
+draft: false
+tags: ["picoCTF", "Cryptography", "Modular Arithmetic"]
+---
+
 - **Platform:** picoGym (picoCTF)
 - **Category:** Cryptography
 - **Difficulty:** Medium
 - **Key Concept:** Encryption with Modular Inverse
----
+
 Downloading the attached .txt file, we encounter a series of 2-3 digit numbers. The objective is getting a meaningful flag from what we have.
 
 ## Solving the Inverse Modular Challenge
